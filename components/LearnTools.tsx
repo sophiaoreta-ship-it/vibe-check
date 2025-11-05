@@ -232,11 +232,10 @@ export default function LearnTools() {
 											lineHeight: '45px',
 											display: 'flex',
 											alignItems: 'center',
-											background: 'linear-gradient(93.72deg, rgba(0, 113, 219, 0.3) 19.87%, rgba(255, 255, 255, 0.3) 114.51%), #FFFFFF',
-											WebkitBackgroundClip: 'text',
-											WebkitTextFillColor: 'transparent',
-											backgroundClip: 'text',
-											textFillColor: 'transparent',
+										background: 'linear-gradient(93.72deg, rgba(0, 113, 219, 0.3) 19.87%, rgba(255, 255, 255, 0.3) 114.51%), #FFFFFF',
+										WebkitBackgroundClip: 'text',
+										WebkitTextFillColor: 'transparent',
+										backgroundClip: 'text',
 										}}
 									>
 										GM! let's build today.
