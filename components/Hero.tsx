@@ -96,7 +96,8 @@ export default function Hero() {
                             initial="hidden"
                             animate="visible"
                         >
-                            Build With AI. Launch With $CHECK.
+                            Build with AI.<br />
+                            Launch with $CHECK.
                         </motion.h1>
                     <motion.p
                         className="mt-3 sm:mt-4 md:mt-6 lg:mt-8 xl:mt-[40px] text-white/70 text-sm sm:text-base md:text-lg lg:text-[20px] font-inter px-2 sm:px-4 w-full max-w-[90%] sm:max-w-[600px] md:max-w-[800px] mx-auto"
@@ -104,7 +105,9 @@ export default function Hero() {
                         initial="hidden"
                         animate="visible"
                     >
-                        Backed by Animoca Brands. AI helps you build faster, crypto lets you raise globally — Vibe Check combines both.
+                        AI lets anyone build.<br />
+                        Crypto democratizes fundraising.<br />
+                        Backed by Animoca Brands.
                     </motion.p>
                     <motion.div
                         className="mt-4 sm:mt-6 md:mt-8 lg:mt-[32px] xl:mt-[40px] inline-flex"
