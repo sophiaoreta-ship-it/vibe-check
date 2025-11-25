@@ -8,7 +8,7 @@ import SiteFooter from '../components/SiteFooter'
 
 export default function Page() {
 	return (
-		<main className="bg-black min-h-screen flex flex-col gap-0">
+		<main id="top" className="bg-black min-h-screen flex flex-col gap-0">
 			<Hero />
 			<About />
 			<LearnTools />

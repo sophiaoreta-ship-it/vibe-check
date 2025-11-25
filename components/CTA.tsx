@@ -1,10 +1,14 @@
 'use client'
 
+import { useState } from 'react'
 import { motion } from 'framer-motion'
 import ScrollReveal from './ScrollReveal'
 import { fadeInUp, staggerContainer } from '../lib/animations'
+import SubmitGameForm from './SubmitGameForm'
 
 export default function CTA() {
+	const [isSubmitOpen, setIsSubmitOpen] = useState(false)
+
 	return (
 		<section className="w-full">
 			<motion.div 
@@ -56,8 +60,8 @@ export default function CTA() {
 
 					{/* Main text */}
 					<ScrollReveal variants={fadeInUp} delay={0.1}>
-						<p className="text-center text-[48px] leading-[72px] max-w-6xl mx-auto text-white font-sora">
-							Pitch your game to top investors like <span className="text-[#2ECCF8]">Animoca Brands</span>, unlock up to <span className="text-[#2ECCF8]">$1M in $CHECK</span> grants, and reach millions of <span className="text-[#2ECCF8]">players worldwide</span>.
+						<p className="text-center text-[26px] sm:text-[32px] md:text-[40px] leading-[1.3] sm:leading-[1.35] md:leading-[1.4] max-w-6xl mx-auto text-white font-sora">
+							AI-powered builders launching strategy games with the <span className="text-[#2ECCF8]">$CHECK token</span> for millions of players across the <span className="text-[#2ECCF8]">Animoca + Chess.com ecosystem</span>.
 						</p>
 					</ScrollReveal>
 
@@ -75,6 +79,7 @@ export default function CTA() {
 							}}
 						>
 							<motion.button
+								onClick={() => setIsSubmitOpen(true)}
 								className="
 									group relative flex flex-row justify-center items-center
 									font-sora font-bold
@@ -121,6 +126,7 @@ export default function CTA() {
 					</ScrollReveal>
 				</motion.div>
 			</motion.div>
+			<SubmitGameForm isOpen={isSubmitOpen} onClose={() => setIsSubmitOpen(false)} />
 		</section>
 	)
 }

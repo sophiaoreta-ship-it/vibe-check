@@ -39,16 +39,16 @@ export default function BuiltBy() {
 							style={{
 								width: '885px',
 								height: '60px',
-								fontSize: '48px',
+								fontSize: '40px',
 								fontWeight: 600,
-								lineHeight: '60px',
+								lineHeight: '52px',
 								display: 'flex',
 								alignItems: 'center',
 								justifyContent: 'center',
 								color: '#FFFFFF',
 							}}
 						>
-							Built By Vibe$CHECK
+							Why Trust Us
 						</h2>
 						
 						{/* Description */}
@@ -56,7 +56,8 @@ export default function BuiltBy() {
 							className="font-inter text-white/70 text-center"
 							style={{
 								width: '885px',
-								height: '24px',
+								height: 'fit-content',
+								minHeight: '24px',
 								fontSize: '20px',
 								fontWeight: 400,
 								lineHeight: '24px',
@@ -67,7 +68,7 @@ export default function BuiltBy() {
 								textShadow: '0px 4px 4px rgba(0, 0, 0, 0.25)',
 							}}
 						>
-							Build, publish, scale, and empower players through in-game $CHECK sinks.
+							Vibe Check is backed by Animoca Brands, so you build inside a proven Web3 network.
 						</p>
 					</div>
 				</ScrollReveal>

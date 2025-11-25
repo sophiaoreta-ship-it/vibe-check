@@ -5,11 +5,7 @@ import { fadeIn } from '../lib/animations'
 
 export default function SiteFooter() {
 	const socialIcons = [
-		{ name: 'Discord', src: '/assets/figma/hifi/ic_outline-discord.png', alt: 'Discord' },
-		{ name: 'Twitter', src: '/assets/figma/hifi/prime_twitter.png', alt: 'Twitter' },
-		{ name: 'YouTube', src: '/assets/figma/hifi/mdi_youtube.png', alt: 'YouTube' },
-		{ name: 'Twitch', src: '/assets/figma/hifi/basil_twitch-solid.png', alt: 'Twitch' },
-		{ name: 'Facebook', src: '/assets/figma/hifi/mdi_facebook.png', alt: 'Facebook' },
+		{ name: 'X', src: '/assets/figma/hifi/prime_twitter.png', alt: 'X (Checkmate Foundation)', href: 'https://x.com/CheckmateFDN' },
 	]
 
 	return (
@@ -25,16 +21,32 @@ export default function SiteFooter() {
 				<div className="text-center flex items-center justify-center gap-3 sm:gap-4 flex-wrap">
 					<div className="flex items-center gap-3 sm:gap-4">
 						{socialIcons.map((icon) => (
-							<img 
+							<a
 								key={icon.name}
-								src={icon.src} 
-								alt={icon.alt}
-								className="object-contain opacity-70"
-								style={{ width: '20px', height: '20px' }}
-							/>
+								href={icon.href}
+								target="_blank"
+								rel="noreferrer"
+								className="inline-flex"
+							>
+								<img 
+									src={icon.src} 
+									alt={icon.alt}
+									className="object-contain opacity-70 hover:opacity-100 transition"
+									style={{ width: '20px', height: '20px' }}
+								/>
+							</a>
 						))}
 					</div>
-					| © 2025 Vibes$CHECK. Terms of Use and License Agreement
+					| © 2025{' '}
+					<a
+						href="https://checkmate.foundation"
+						target="_blank"
+						rel="noreferrer"
+						className="underline-offset-2 hover:underline text-white/80"
+					>
+						Checkmate Foundation
+					</a>
+					. Terms of Use and License Agreement
 				</div>
 			</div>
 		</motion.footer>

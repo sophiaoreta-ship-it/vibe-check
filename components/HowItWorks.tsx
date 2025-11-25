@@ -1,10 +1,14 @@
 'use client'
 
+import { useState } from 'react'
 import { motion } from 'framer-motion'
 import ScrollReveal from './ScrollReveal'
 import { fadeInUp, staggerContainer } from '../lib/animations'
+import SubmitGameForm from './SubmitGameForm'
 
 export default function HowItWorks() {
+	const [isSubmitOpen, setIsSubmitOpen] = useState(false)
+
 	return (
 		<section className="w-full">
 			{/* Frame 1000012232 - Main container */}
@@ -34,7 +38,7 @@ export default function HowItWorks() {
 					}}
 					variants={staggerContainer}
 				>
-					{/* How $CHECK Works */}
+					{/* The Vibe Check Model */}
 					<ScrollReveal variants={fadeInUp}>
 						<h2 
 							className="font-sora text-white text-center capitalize"
@@ -42,9 +46,9 @@ export default function HowItWorks() {
 								width: '100%',
 								maxWidth: '1280px',
 								height: '60px',
-								fontSize: '48px',
+								fontSize: '40px',
 								fontWeight: 600,
-								lineHeight: '60px',
+								lineHeight: '52px',
 								display: 'flex',
 								alignItems: 'center',
 								justifyContent: 'center',
@@ -52,7 +56,7 @@ export default function HowItWorks() {
 								textTransform: 'capitalize',
 							}}
 						>
-							How $CHECK Works
+							The Vibe Check Model
 						</h2>
 					</ScrollReveal>
 
@@ -83,7 +87,7 @@ export default function HowItWorks() {
 									textShadow: '0px 4px 4px rgba(0, 0, 0, 0.25)',
 								}}
 							>
-								$CHECK powers the entire creation loop — from funding to building to publishing. Every action in the ecosystem strengthens its value.
+								We flip Web3 from hype-first to product-first: product → token → users → scale.
 							</p>
 						</div>
 					</ScrollReveal>
@@ -121,7 +125,7 @@ export default function HowItWorks() {
 								gap: '48px',
 							}}
 						>
-							{/* Frame 1000012225 - Card 1: Build Using $CHECK */}
+							{/* Frame 1000012225 - Card 1: Submit & Build */}
 							<ScrollReveal variants={fadeInUp}>
 								<div 
 									className="flex flex-col items-start"
@@ -145,7 +149,7 @@ export default function HowItWorks() {
 											color: '#FFFFFF',
 										}}
 									>
-										Build Using $CHECK
+										Submit & Build
 									</h3>
 									<p 
 										className="font-inter text-white/70"
@@ -161,12 +165,12 @@ export default function HowItWorks() {
 											textShadow: '0px 4px 4px rgba(0, 0, 0, 0.25)',
 										}}
 									>
-										Access our suite of AI tools for coding, art generation, and video production. Use $CHECK to publish your game and maintain its infrastructure.
+										Indie devs submit ideas and prototypes; we pick the best, fund them, and launch to our network.
 									</p>
 								</div>
 							</ScrollReveal>
 
-							{/* Frame 1000012226 - Card 2: Earn $CHECK to Grow */}
+							{/* Frame 1000012226 - Card 2: Core Utility */}
 							<ScrollReveal variants={fadeInUp} delay={0.1}>
 								<div 
 									className="flex flex-col items-start"
@@ -190,7 +194,7 @@ export default function HowItWorks() {
 											color: '#FFFFFF',
 										}}
 									>
-										Earn $CHECK to Grow
+										Core Utility
 									</h3>
 									<p 
 										className="font-inter text-white/70"
@@ -206,12 +210,12 @@ export default function HowItWorks() {
 											textShadow: '0px 4px 4px rgba(0, 0, 0, 0.25)',
 										}}
 									>
-										Receive $CHECK grants ($2K – $1M USD) to fund your development. Games with in-game $CHECK sinks earn rewards from the ecosystem.
+										Every game uses $CHECK to publish, pay for infra, and tap AI tools. More games = stronger token demand.
 									</p>
 								</div>
 							</ScrollReveal>
 
-							{/* Frame 1000012227 - Card 3: Loop the Play */}
+							{/* Frame 1000012227 - Card 3: Distribution */}
 							<ScrollReveal variants={fadeInUp} delay={0.2}>
 								<div 
 									className="flex flex-col items-start"
@@ -235,7 +239,7 @@ export default function HowItWorks() {
 											color: '#FFFFFF',
 										}}
 									>
-										Loop the Play
+										Distribution
 									</h3>
 									<p 
 										className="font-inter text-white/70"
@@ -251,7 +255,7 @@ export default function HowItWorks() {
 											textShadow: '0px 4px 4px rgba(0, 0, 0, 0.25)',
 										}}
 									>
-										As players spend $CHECK in-game, builders and the community benefit — creating a sustainable economy of innovation.
+										Your game reaches Anichess players, Chess.com, and the wider Animoca ecosystem.
 									</p>
 								</div>
 							</ScrollReveal>
@@ -362,6 +366,7 @@ export default function HowItWorks() {
 						}}
 					>
 						<motion.button
+							onClick={() => setIsSubmitOpen(true)}
 							className="
 								group relative flex flex-row justify-center items-center
 								font-sora font-bold
@@ -412,6 +417,7 @@ export default function HowItWorks() {
 					</motion.div>
 				</ScrollReveal>
 			</motion.div>
+			<SubmitGameForm isOpen={isSubmitOpen} onClose={() => setIsSubmitOpen(false)} />
 		</section>
 	)
 }

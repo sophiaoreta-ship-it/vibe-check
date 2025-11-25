@@ -1,9 +1,13 @@
 'use client'
 
+import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { heroTitle, heroSubtitle, heroButton } from '../lib/animations'
+import SubmitGameForm from './SubmitGameForm'
 
 export default function Hero() {
+    const [isSubmitOpen, setIsSubmitOpen] = useState(false)
+
     return (
         <section className="relative w-full overflow-hidden rounded-b-[12px] sm:rounded-b-[16px] md:rounded-b-[20px] lg:rounded-b-[24px]" style={{ minHeight: '80vh' }}>
             {/* Background images with parallax effect */}
@@ -25,7 +29,7 @@ export default function Hero() {
                         {/* Home */}
                         <motion.a
                             className="text-white text-[10px] sm:text-xs md:text-sm lg:text-[18px] font-inter relative px-1 sm:px-1.5 py-1 rounded-md transition-all duration-300 group hover:text-[#2ECCF8] whitespace-nowrap"
-                            href="#"
+                            href="#top"
                             whileTap={{ scale: 0.95 }}
                         >
                             Home
@@ -36,7 +40,7 @@ export default function Hero() {
                         {/* Build */}
                         <motion.a
                             className="text-white text-[10px] sm:text-xs md:text-sm lg:text-[18px] font-inter relative px-1 sm:px-1.5 py-1 rounded-md transition-all duration-300 group hover:text-[#2ECCF8] whitespace-nowrap"
-                            href="#"
+                            href="#build"
                             whileTap={{ scale: 0.95 }}
                         >
                             Build
@@ -44,7 +48,9 @@ export default function Hero() {
 
                         {/* Logo - centered between Build and $CHECK */}
                         <motion.a
-                            href="#"
+                            href="https://checkmate.foundation"
+                            target="_blank"
+                            rel="noreferrer"
                             className="mx-0.5 sm:mx-1 flex items-center justify-center min-w-[40px] min-h-[40px] sm:min-w-[50px] sm:min-h-[50px] md:min-w-[60px] md:min-h-[60px] lg:min-w-[70px] lg:min-h-[70px]"
                             whileTap={{ scale: 0.95 }}
                             transition={{ duration: 0.3 }}
@@ -85,20 +91,20 @@ export default function Hero() {
                 <div className="flex-1 flex flex-col items-center justify-center pb-6 sm:pb-8">
                     <div className="text-center w-full max-w-5xl px-2 sm:px-4">
                         <motion.h1
-                            className="font-sora text-white text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl 2xl:text-[128px] leading-[1.1] sm:leading-[1.15] tracking-[-0.02em] [text-shadow:0_1px_12px_theme(colors.brand.cyan)] px-2 sm:px-4"
+                            className="font-sora text-white text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl 2xl:text-[72px] leading-[1.1] sm:leading-[1.15] tracking-[-0.02em] [text-shadow:0_1px_12px_theme(colors.brand.cyan)] px-2 sm:px-4"
                             variants={heroTitle}
                             initial="hidden"
                             animate="visible"
                         >
-                            Create the Future of Play Together.
+                            Build With AI. Launch With $CHECK.
                         </motion.h1>
                     <motion.p
-                        className="mt-3 sm:mt-4 md:mt-6 lg:mt-8 xl:mt-[40px] text-white/70 text-sm sm:text-base md:text-lg lg:text-[20px] font-inter px-2 sm:px-4 w-full max-w-[90%] sm:max-w-[600px] md:max-w-[706px] mx-auto"
+                        className="mt-3 sm:mt-4 md:mt-6 lg:mt-8 xl:mt-[40px] text-white/70 text-sm sm:text-base md:text-lg lg:text-[20px] font-inter px-2 sm:px-4 w-full max-w-[90%] sm:max-w-[600px] md:max-w-[800px] mx-auto"
                         variants={heroSubtitle}
                         initial="hidden"
                         animate="visible"
                     >
-                        Turn your ideas into real playable worlds. Share your game and become part of the playground of innovation.
+                        Backed by Animoca Brands. AI helps you build faster, crypto lets you raise globally — Vibe Check combines both.
                     </motion.p>
                     <motion.div
                         className="mt-4 sm:mt-6 md:mt-8 lg:mt-[32px] xl:mt-[40px] inline-flex"
@@ -107,6 +113,7 @@ export default function Hero() {
                         animate="visible"
                     >
                         <motion.button
+                            onClick={() => setIsSubmitOpen(true)}
                             className="
                                 group relative flex flex-row justify-center items-center
                                 font-sora font-bold text-base sm:text-lg md:text-[20px] leading-[16px]
@@ -147,6 +154,8 @@ export default function Hero() {
                     </div>
                 </div>
             </div>
+            {/* Submit Game modal */}
+            <SubmitGameForm isOpen={isSubmitOpen} onClose={() => setIsSubmitOpen(false)} />
         </section>
     )
 }

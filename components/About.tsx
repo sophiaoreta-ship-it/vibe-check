@@ -6,7 +6,7 @@ import { fadeInUp, staggerContainer } from '../lib/animations'
 
 export default function About() {
 	return (
-		<section className="w-full px-4 sm:px-6 lg:px-8 py-12 sm:py-16 md:py-20 lg:py-[80px]">
+		<section id="build" className="w-full px-4 sm:px-6 lg:px-8 py-12 sm:py-16 md:py-20 lg:py-[80px]">
 			<motion.div
 				className="mx-auto max-w-screen-xl flex flex-col items-center gap-3 sm:gap-4 text-center"
 				variants={staggerContainer}
@@ -15,11 +15,11 @@ export default function About() {
 				viewport={{ once: true, margin: '-100px' }}
 			>
 				<ScrollReveal variants={fadeInUp}>
-					<h2 className="font-sora font-bold text-white text-3xl sm:text-4xl md:text-5xl lg:text-[48px] leading-none">Why Build With Us</h2>
+					<h2 className="font-sora font-bold text-white text-2xl sm:text-3xl md:text-4xl lg:text-[40px] leading-none">What Builders Get</h2>
 				</ScrollReveal>
 				<ScrollReveal variants={fadeInUp} delay={0.1}>
 					<p className="font-inter text-base sm:text-lg md:text-[20px] text-white/70 max-w-3xl px-2">
-						We're redefining how games are built through the power of AI
+						We help builders ship faster with AI, raise global capital, and get hands-on support.
 					</p>
 				</ScrollReveal>
 				<motion.div
@@ -118,7 +118,7 @@ export default function About() {
 										color: '#FFFFFF',
 									}}
 								>
-									Get funded
+									AI-Powered Creation
 								</h3>
 
 								{/* Description */}
@@ -134,7 +134,7 @@ export default function About() {
 										color: 'rgba(255, 255, 255, 0.7)',
 									}}
 								>
-									We kickstart your vision with a $CHECK grant from $2K to $1M USD — whether it's your first prototype or a full-scale release, we help turn ideas into playable realities.
+									Ship in days, not months with AI coders, RAG-connected docs, and templates that 10x your team.
 								</p>
 							</div>
 						</div>
@@ -230,7 +230,7 @@ export default function About() {
 										color: '#FFFFFF',
 									}}
 								>
-									Build smart & fast
+									Fair Launch & Funding
 								</h3>
 
 								{/* Description */}
@@ -246,7 +246,7 @@ export default function About() {
 										color: 'rgba(255, 255, 255, 0.7)',
 									}}
 								>
-									We leverage our game-focused AI and LLMs to speed up development, refine gameplay, and generate narratives or code — your creative co-pilot for faster iteration.
+									Tap global capital with tokenomics, listings, and fair launch frameworks — your token becomes the engine.
 								</p>
 							</div>
 						</div>
@@ -342,7 +342,7 @@ export default function About() {
 										color: '#FFFFFF',
 									}}
 								>
-									Reach players
+									Unmatched Network
 								</h3>
 
 								{/* Description */}
@@ -358,7 +358,7 @@ export default function About() {
 										color: 'rgba(255, 255, 255, 0.7)',
 									}}
 								>
-									Our platform helps you launch and reach players globally, so your game can gain traction, feedback, and fans from the start.
+									Access Animoca Brands, Chess.com distribution, and 1M+ gamers — a built-in growth engine.
 								</p>
 							</div>
 						</div>

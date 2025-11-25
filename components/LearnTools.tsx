@@ -41,9 +41,9 @@ export default function LearnTools() {
 							style={{
 								width: 'fit-content',
 								height: 'fit-content',
-								fontSize: '48px',
+								fontSize: '40px',
 								fontWeight: 600,
-								lineHeight: '60px',
+								lineHeight: '52px',
 								display: 'flex',
 								alignItems: 'center',
 								justifyContent: 'center',
@@ -52,7 +52,7 @@ export default function LearnTools() {
 								color: '#FFFFFF',
 							}}
 						>
-							Learn The Tools You Need
+							AI Game Tools
 						</h2>
 					</ScrollReveal>
 
@@ -62,7 +62,8 @@ export default function LearnTools() {
 							className="font-inter text-white/70 text-center"
 							style={{
 								width: '885px',
-								height: '48px',
+								height: 'fit-content',
+								minHeight: '48px',
 								fontSize: '20px',
 								fontWeight: 400,
 								lineHeight: '24px',
@@ -73,7 +74,7 @@ export default function LearnTools() {
 								textShadow: '0px 4px 4px rgba(0, 0, 0, 0.25)',
 							}}
 						>
-							Everything you need to start creating — from coding and art generation to publishing your first playable world using $CHECK.
+							Instant coding help, Web/React/Godot templates, Auto-generated art/assets, and RAG-powered documentation.
 						</p>
 					</ScrollReveal>
 				</motion.div>
@@ -238,7 +239,7 @@ export default function LearnTools() {
 											backgroundClip: 'text',
 										}}
 									>
-										GM! let's build today.
+										Strategic Positioning
 									</h3>
 									{/* What's your next big idea? */}
 									<p
@@ -252,9 +253,10 @@ export default function LearnTools() {
 											display: 'flex',
 											alignItems: 'center',
 											color: '#437B98',
+											whiteSpace: 'nowrap'
 										}}
 									>
-										What's your next big idea?
+										A Build-to-Earn Platform
 									</p>
 								</div>
 
@@ -273,7 +275,7 @@ export default function LearnTools() {
 										className="font-inter"
 										style={{
 											width: '1036px',
-											height: '24px',
+											height: 'fit-content',
 											fontSize: '20px',
 											fontWeight: 400,
 											lineHeight: '24px',
@@ -284,7 +286,7 @@ export default function LearnTools() {
 											textShadow: '0px 4px 4px rgba(0, 0, 0, 0.25)',
 										}}
 									>
-										Vibecode your first game with AI — together with us.
+										Builders don’t farm. Builders create value — and get paid in $CHECK.
 									</p>
 
 									{/* card */}
@@ -345,7 +347,7 @@ export default function LearnTools() {
 														flexGrow: 0,
 													}}
 												>
-													"Create a runner game that speeds up with your music."
+													"Instant coding help & asset generation."
 												</p>
 												{/* Frame 1000012172 - TAB button */}
 												<div
@@ -391,7 +393,7 @@ export default function LearnTools() {
 															textShadow: '0px 4px 4px rgba(0, 0, 0, 0.25)',
 														}}
 													>
-														TAB
+														AI
 													</span>
 												</div>
 											</div>
@@ -451,7 +453,7 @@ export default function LearnTools() {
 															textShadow: '0px 4px 4px rgba(0, 0, 0, 0.25)',
 														}}
 													>
-														Build a puzzle game
+														AI Coders
 													</span>
 												</div>
 												{/* Cooking game */}
@@ -496,7 +498,7 @@ export default function LearnTools() {
 															textShadow: '0px 4px 4px rgba(0, 0, 0, 0.25)',
 														}}
 													>
-														Cooking game
+														Art Tools
 													</span>
 												</div>
 												{/* RPG concept */}
@@ -541,7 +543,7 @@ export default function LearnTools() {
 															textShadow: '0px 4px 4px rgba(0, 0, 0, 0.25)',
 														}}
 													>
-														RPG concept
+														Docs
 													</span>
 												</div>
 												{/* FPS Shooting */}
@@ -586,7 +588,7 @@ export default function LearnTools() {
 															textShadow: '0px 4px 4px rgba(0, 0, 0, 0.25)',
 														}}
 													>
-														FPS Shooting
+														SDKs
 													</span>
 												</div>
 											</div>
@@ -621,7 +623,7 @@ export default function LearnTools() {
 										textShadow: '0px 4px 4px rgba(0, 0, 0, 0.25)',
 									}}
 								>
-									Learn all the tools you need
+									Powered by $CHECK
 								</p>
 
 								{/* Frame 1000012182 - Tool icons row */}
